@@ -1,0 +1,42 @@
+.banner {
+  background-color: #eef4f7;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 16px 160px;
+  padding: 40px 24px;
+}
+
+.stat {
+  font-size: 22px;
+  color: #000000;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.stat strong {
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .banner {
+    gap: 16px 80px;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner {
+    flex-direction: column;
+    gap: 12px;
+    padding: 28px 20px;
+  }
+
+  .stat:nth-child(1) {
+    font-size: 14px; /* 150+ Quality Services */
+  }
+
+  .stat:nth-child(2) {
+    font-size: 15px; /* 10+ Years of Experience */
+  }
+}
