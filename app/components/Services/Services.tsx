@@ -5,7 +5,7 @@ import styles from "./Services.module.css";
 
 export default function Services() {
   return (
-    <section className={styles.section}>
+    <section className={styles.section} id="services">
       <Reveal>
         <h2 className={styles.title}>
           <span className={styles.bold}>SERVICES</span>

@@ -14,7 +14,7 @@ export default function SmoothScroll({
 
     const lenis = new Lenis({
       duration: 1.3,        // how long the glide lasts (seconds)
-      wheelMultiplier: 0.2, // lower = shorter steps per wheel tick
+      wheelMultiplier: 0.4, // lower = shorter steps per wheel tick
       smoothWheel: true,
       anchors: true,        // smooth scroll for #hash links
     });

@@ -6,12 +6,12 @@ import Link from "next/link";
 import styles from "./NavBar.module.css";
 
 const links = [
-  { label: "About", href: "/about" },
-  { label: "Services", href: "/services" },
+  { label: "About", href: "/#about" },
+  { label: "Services", href: "/#services" },
   { label: "Terms & Condition", href: "/terms-and-conditions" },
   { label: "Refund", href: "/refund" },
   { label: "Privacy Policy", href: "/privacy-policy" },
-  { label: "Contact Us", href: "/contact" },
+  { label: "Contact Us", href: "/#footer" },
 ];
 
 export default function NavBar() {

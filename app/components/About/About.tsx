@@ -4,7 +4,7 @@ import styles from "./About.module.css";
 
 export default function About() {
   return (
-    <section className={styles.section}>
+    <section className={styles.section} id="about">
       {/* Row 1: image left, text right. Slides in from the left */}
       <Reveal direction="left">
         <div className={styles.row}>

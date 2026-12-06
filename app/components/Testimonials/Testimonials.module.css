@@ -1,0 +1,166 @@
+.section {
+  position: relative;
+  padding: 40px 24px 40px;
+  overflow-x: clip;
+}
+
+/* ---------- Dotted path ---------- */
+.pathWrap {
+  position: absolute;
+  top: 104px;
+  left: 0;
+  width: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.path {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Plane sitting on the end of the path (1845/1920, 112/474 of the SVG) */
+.pathPlane {
+  position: absolute;
+  left: 96.1%;
+  top: 23.6%;
+  width: clamp(14px, 1.3vw, 25px);
+  height: clamp(14px, 1.3vw, 25px);
+  transform: translate(-50%, -50%) rotate(-10deg);
+}
+
+/* ---------- Title ---------- */
+.title {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 40px;
+  font-size: 32px;
+  line-height: 1;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.titlePlane {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+}
+
+.titleText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.dark {
+  color: #032b43;
+}
+
+.teal {
+  color: #0e7490;
+}
+
+/* ---------- Card ---------- */
+.card {
+  position: relative;
+  z-index: 1;
+  max-width: 878px;
+  margin: 0 auto;
+  background-color: #64748b;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.track {
+  display: flex;
+  transition: transform 0.9s ease-in-out;
+}
+
+.slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  min-height: 452px;
+  margin: 0;
+  padding: 88px 48px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.author {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 20px;
+  line-height: 1.1;
+  margin-bottom: 28px;
+}
+
+.name {
+  font-weight: 700;
+}
+
+.place {
+  font-weight: 300;
+}
+
+.quote {
+  max-width: 700px;
+  font-size: 20px;
+  line-height: 1.55;
+  font-weight: 300;
+}
+
+.stars {
+  margin-top: auto;
+  padding-top: 40px;
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+  .section {
+    padding: 32px 16px 40px;
+  }
+
+  .title {
+    font-size: 24px;
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .titlePlane {
+    width: 32px;
+    height: 32px;
+  }
+
+  .slide {
+    min-height: 380px;
+    padding: 48px 20px 40px;
+  }
+
+  .author,
+  .quote,
+  .stars {
+    font-size: 15px;
+  }
+
+  .author {
+    margin-bottom: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    transition: none;
+  }
+}

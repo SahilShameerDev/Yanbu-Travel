@@ -1,0 +1,157 @@
+.footer {
+  background-color: #032b43;
+  color: #eef4f7;
+  padding: 120px 24px 56px;
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  gap: 48px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 120px;
+}
+
+/* ---------- Brand ---------- */
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.name {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.tagline,
+.time {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.copy {
+  margin-top: 56px;
+  font-size: 13px;
+}
+
+/* ---------- Contact ---------- */
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-size: 16px;
+}
+
+.heading {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.contactList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.contact a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+.address {
+  font-style: normal;
+  margin-top: 12px;
+}
+
+/* ---------- Links ---------- */
+.links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.link {
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.link:hover {
+  opacity: 0.65;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1280px) {
+  .inner {
+    padding: 0 48px;
+    gap: 32px;
+  }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+  .footer {
+    padding: 56px 24px 32px;
+  }
+
+  .inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    padding: 0;
+    text-align: center;
+  }
+
+  .brand {
+    gap: 20px;
+    align-items: center;
+  }
+
+  .name {
+    font-size: 20px;
+  }
+
+  .contact {
+    align-items: center;
+    gap: 16px;
+  }
+
+  .links {
+    gap: 12px;
+  }
+
+  /* Copyright moves to the bottom, below the links */
+  .brand {
+    display: contents;
+  }
+
+  .brand > div,
+  .time {
+    grid-row: 1;
+  }
+
+  .contact {
+    grid-row: 2;
+  }
+
+  .links {
+    grid-row: 3;
+  }
+
+  .copy {
+    grid-row: 4;
+    margin-top: 0;
+    padding-top: 24px;
+    border-top: 1px solid rgba(238, 244, 247, 0.2);
+  }
+}
