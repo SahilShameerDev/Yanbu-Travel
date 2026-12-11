@@ -1,7 +1,15 @@
+export type PolicyItem =
+  | string
+  | {
+      label: string;
+      text?: string;
+      links?: { text: string; href: string }[];
+    };
+
 export type PolicySection = {
   heading: string;
   paragraphs?: string[];
-  list?: string[];
+  list?: PolicyItem[];
 };
 
 const para =

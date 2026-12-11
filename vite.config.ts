@@ -5,12 +5,16 @@ import { imagesOptimizer } from "@vinext/cloudflare/images/images-optimizer";
 import { createHash } from "node:crypto";
 import { patchCssModules } from "vite-css-modules";
 import path from "node:path";
+import { kvDataAdapter } from "@vinext/cloudflare/cache/kv-data-adapter";
 
 export default defineConfig({
   plugins: [
     patchCssModules({ exportMode: "default" }),
     vinext({
-      images: { optimizer: imagesOptimizer() },
+        cache: {
+            data: kvDataAdapter(), // uses the VINEXT_KV_CACHE binding
+        },
+        images: { optimizer: imagesOptimizer() },
     }),
     cloudflare({
       viteEnvironment: {
