@@ -68,7 +68,7 @@ export default function NavBar() {
             {link.label}
           </Link>
         ))}
-        <Link href="/book" className={styles.panelButton} onClick={close}>
+        <Link href="/destinations" className={styles.panelButton} onClick={close}>
           Book Now
         </Link>
       </div>
