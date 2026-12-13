@@ -9,7 +9,10 @@ type Props = {
   image: string;
   alt: string;
   intro?: string[];
-  sections: PolicySection[];
+  outro?: string[];
+  sections?: PolicySection[];
+  leadIntro?: boolean;
+  children?: React.ReactNode;
 };
 
 function renderItem(item: PolicyItem) {
@@ -35,7 +38,10 @@ export default function PolicyPage({
   image,
   alt,
   intro,
-  sections,
+  outro,
+  sections = [],
+  leadIntro = false,
+  children,
 }: Props) {
   return (
     <main>
@@ -45,7 +51,7 @@ export default function PolicyPage({
       <div className={styles.wrapper}>
         <article className={styles.content}>
           {intro && (
-            <div className={styles.intro}>
+            <div className={`${styles.intro} ${leadIntro ? styles.lead : ""}`}>
               {intro.map((text, i) => (
                 <p key={i} className={styles.para}>
                   {text}
@@ -53,6 +59,8 @@ export default function PolicyPage({
               ))}
             </div>
           )}
+
+          {children}
 
           {sections.map((section) => (
             <section key={section.heading} className={styles.block}>
@@ -71,6 +79,16 @@ export default function PolicyPage({
               )}
             </section>
           ))}
+
+          {outro && (
+            <div className={styles.outro}>
+              {outro.map((text, i) => (
+                <p key={i} className={styles.para}>
+                  {text}
+                </p>
+              ))}
+            </div>
+          )}
         </article>
         <Footer />
       </div>

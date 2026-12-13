@@ -9,7 +9,7 @@ type Props = {
 };
 
 export default function Hero({
-  image = "/images/hero.png",
+  image = "/images/hero.jpg",
   alt = "Tea plantation with houses in the hills",
   title,
   compact = false,

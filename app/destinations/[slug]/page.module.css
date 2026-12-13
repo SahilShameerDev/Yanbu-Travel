@@ -1,0 +1,115 @@
+.main {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  color: #032b43;
+}
+
+.intro {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.75;
+  color: #64748b;
+}
+
+.section {
+  margin-top: 3rem;
+}
+
+.heading {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  gap: 1.25rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.attraction {
+  border-radius: 0.75rem;
+  background: #eef4f7;
+  padding: 1.25rem;
+}
+
+.attraction h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #0e7490;
+}
+
+.attraction p {
+  margin: 0.5rem 0 0;
+  color: #64748b;
+}
+
+.snapshot {
+  margin-top: 3rem;
+  border-radius: 0.75rem;
+  background: #032b43;
+  padding: 2rem;
+  color: #fff;
+}
+
+.facts {
+  display: grid;
+  gap: 1.25rem;
+  margin: 1rem 0 0;
+}
+
+.facts dt {
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.facts dd {
+  margin: 0.25rem 0 0;
+}
+
+.closing {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.closing p {
+  margin: 0 auto;
+  max-width: 40rem;
+  font-size: 1.1rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.back {
+  border: 1px solid #64748b;
+  border-radius: 999px;
+  padding: 0.7rem 1.6rem;
+  color: #64748b;
+  text-decoration: none;
+}
+
+.back:hover {
+  background: #eef4f7;
+}
+
+.back:focus-visible {
+  outline: 3px solid #0e7490;
+  outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  .grid,
+  .facts {
+    grid-template-columns: 1fr 1fr;
+  }
+}

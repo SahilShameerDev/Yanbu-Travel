@@ -28,7 +28,7 @@ export default function Services() {
             <p className={styles.cardText}>
               Explore Our Domestic Tour Packages For You.
             </p>
-            <Link href="/book" className={styles.cardButton}>
+            <Link href="/destinations" className={styles.cardButton}>
               Book Now
             </Link>
           </div>

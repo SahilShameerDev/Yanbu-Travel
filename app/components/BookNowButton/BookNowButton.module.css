@@ -1,0 +1,100 @@
+.button {
+  cursor: pointer;
+  border: none;
+  border-radius: 999px;
+  background: #8db627;
+  padding: 0.7rem 1.6rem;
+  font: inherit;
+  font-weight: 500;
+  color: #fff;
+  transition: background 0.2s;
+}
+
+.button:hover {
+  background: #7aa022;
+}
+
+.button:focus-visible,
+.whatsapp:focus-visible,
+.close:focus-visible {
+  outline: 3px solid #0e7490;
+  outline-offset: 2px;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(3, 43, 67, 0.6);
+}
+
+.modal {
+  width: 100%;
+  max-width: 28rem;
+  border-radius: 1rem;
+  background: #fff;
+  padding: 2rem;
+  color: #032b43;
+}
+
+.heading {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.text {
+  margin: 0.75rem 0 0;
+  color: #64748b;
+}
+
+.number {
+  margin: 1.25rem 0 0;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.small {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.whatsapp {
+  flex: 1;
+  border-radius: 999px;
+  background: #8db627;
+  padding: 0.7rem 1.2rem;
+  text-align: center;
+  font-weight: 500;
+  color: #fff;
+  text-decoration: none;
+}
+
+.whatsapp:hover {
+  background: #7aa022;
+}
+
+.close {
+  cursor: pointer;
+  border: 1px solid #64748b;
+  border-radius: 999px;
+  background: transparent;
+  padding: 0.7rem 1.2rem;
+  font: inherit;
+  color: #64748b;
+}
+
+.close:hover {
+  background: #eef4f7;
+}

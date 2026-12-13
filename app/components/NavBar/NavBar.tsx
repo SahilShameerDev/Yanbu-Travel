@@ -7,7 +7,7 @@ import styles from "./NavBar.module.css";
 
 const links = [
   { label: "About", href: "/about" },
-  { label: "Services", href: "/#services" },
+  { label: "Services", href: "/destinations" },
   { label: "Terms & Condition", href: "/terms-and-conditions" },
   { label: "Privacy Policy", href: "/privacy-policy" },
   { label: "Contact Us", href: "/#footer" },
@@ -50,7 +50,7 @@ export default function NavBar() {
         ))}
       </nav>
 
-      <Link href="/book" className={styles.button}>
+      <Link href="/destinations"  className={styles.button}>
         Book Now
       </Link>
 
