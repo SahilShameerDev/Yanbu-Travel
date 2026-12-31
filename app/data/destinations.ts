@@ -17,6 +17,7 @@ export type Destination = {
 export const CONTACT = {
   whatsappNumber: "919496897798", // confirm which of the two numbers is the WhatsApp one
   whatsappDisplay: "+91 94968 97798",
+  enquiryUrl: "https://script.google.com/macros/s/AKfycbwB7gcegFolKTDYrbcsTl6X0XmcRtUKFDZ6Do6X5ufAtlyQ8ATewy2MohZ66NgDDcH_/exec", // from Apps Script > Deploy
   email: "info@yanbutravel.com",
   address: "Mathilakam, Thrissur District, Kerala, India - 680685",
 };
